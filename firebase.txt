@@ -1,0 +1,3 @@
+firebase project key-(kpa-erp-6cce4)
+firebase project name- kpa-erp
+
